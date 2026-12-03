@@ -46,6 +46,8 @@ REACT_APP_PASSCODE = <secret passcode>
 - Wifi Connection: 
   List all available networks - `t2 wifi -l`
   Connect to network = `t2 wifi -n "network name" -p "networkpassword"`
+
+  node ./bin/tessel-2.js wifi -n '*** *** *** *** '\''**!' -p '**********'
   
   If tessel ip address has changed, update in `.env` file*
   *Updated to use `bishop.local` (name of tessel) instead of ever changing ip address
